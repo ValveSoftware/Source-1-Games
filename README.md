@@ -35,12 +35,12 @@ Please place logs either in a code block ([go here](https://guides.github.com/fe
 ### System information
 
 Your system information must include:
-- your Linux distro or OS version
-- your Desktop/Window Manager (Linux only)
-- your Graphics card info (manufacturer, card version), any and all graphics driver versions
-- anything else that you think may be useful (mouse/keyboard, filesystem type, etc).
+- your operating system name and version. For Linux systems, the distro name too;
+- Linux-only: your Desktop Environment (DE) and Window Manager (WM);
+- your Graphics card info (manufacturer, card version etc.), any and all graphics driver versions;
+- anything else that you think may be useful (mouse/keyboard, filesystem type, etc.).
 
-The preferred and easiest way to get this information is from Steam's Hardware Information viewer from the menu (`Help -> System Information`).
+The preferred and easiest way to get this information is from Steam Client's Hardware Information viewer from the menu (`Help -> System Information`).
 
 Once your information appears: right-click within the dialog, choose `Select All`, right-click again, and then choose `Copy`.
 Paste this information into your report, preferably in a code block or a [gist](https://gist.github.com).

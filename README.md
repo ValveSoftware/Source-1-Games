@@ -1,14 +1,14 @@
 Source-1-Games
 ==============
 
-This is the README for the Source 1 based games.  Source 1 based games include Team Fortress 2, Left4Dead2, and Counter-Strike: Source.
+This is the README for the Source 1 based games.  Source 1 based games include Team Fortress 2, Left 4 Dead 2, and Counter-Strike: Source.
 
-Please use this repository to report bugs and feature requests for Team Fortress 2, Counter-Strike: Source, Left4Dead2, and the Source 1 Engine.
+Please use this repository to report bugs and feature requests for Team Fortress 2, Counter-Strike: Source, Left 4 Dead 2, and the Source 1 Engine.
 
 Conduct
 -------
 
-There are basic rules of conduct that should be followed at all times by everyone participating in the discussions.  While this is generally a relaxed environment, please remember the following:
+There are basic rules of conduct that should be followed at all times by everyone participating in the discussions. While this is generally a relaxed environment, please remember the following:
 
 - Do not insult, harass, or demean anyone.
 - Do not intentionally multi-post an issue.
